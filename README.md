@@ -1,1 +1,1 @@
-# no-npc
+# no-npc (very better) for FiveM
